@@ -1,0 +1,1 @@
+{"events":[{"distance_km":0,"duration_s":120,"event_id":"noise-glitch","kind":"noise","magnitude":0,"noise_level_mm":0.002,"sampling_rate_hz":100,"seed":33,"spike_amplitude_mm":0.05,"spike_count":3,"station":"STA01"}]}
